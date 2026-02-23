@@ -1,0 +1,136 @@
+
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #f4f4f4;
+    color: #333;
+}
+
+
+header {
+    background-color: #ffffff;
+    color: white;
+    padding: 15px 0;
+    text-align: center;
+    position: fixed;
+    width: 100%;
+    top: 0;
+    z-index: 1000;
+}
+
+.header-container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    max-width: 1200px;
+    margin: auto;
+    padding: 0 20px;
+}
+
+.logo {
+    height: 60px;
+}
+
+.search-box input {
+    padding: 8px;
+    border: solid;
+    border-radius: 5px;
+    border-width: 2px;
+    border-color: grey;
+}
+
+.search-box button {
+    padding: 8px 12px;
+    background: #ffcc00;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    
+}
+
+.scroll-banner {
+    background: #ffcc00;
+    color: #004080;
+    padding: 5px;
+    text-align: center;
+    font-weight: bold;
+    padding-top: 8px;
+    margin-top: 15px;
+}
+
+
+.sidebar {
+    width: 250px;
+    background: #004080;
+    color: white;
+    padding: 20px;
+    position: fixed;
+    top: 100px;
+    left: 0;
+    height: 100vh;
+    z-index: 5;
+}
+
+.sidebar ul {
+    list-style: disc;
+    padding: left 2px; ;
+}
+
+.sidebar ul li {
+    margin: 10px 0;
+}
+
+.sidebar ul li a {
+    color: white;
+    text-decoration: none;
+}
+
+
+.content {
+    margin-left: 270px;
+    padding: 20px;
+}
+
+.image-banner {
+    background-image: url('https://media.collegedekho.com/media/img/institute/new-resized-banner/2878_p1926mau4o1t8d1rp9129sbec54gg%20(1).jpg');
+    background-size:contain;
+    height: 300px;
+    border-radius: 10px;
+    margin-bottom: 20px;
+    margin-left: 10px;
+    margin-top: 130px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+}
+
+.college-info {
+    background: white;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+    margin-left: 10px;
+}
+
+
+footer {
+    background: #004080;
+    color: white;
+    text-align: center;
+    padding: 15px 0;
+    position: relative;
+    margin-top: auto;
+}
+
+footer a {
+    color: #ffcc00;
+    text-decoration: none;
+}
+
+footer a:hover {
+    text-decoration: underline;
+}
+
+.video{
+    display: inline-block;
+}
+
